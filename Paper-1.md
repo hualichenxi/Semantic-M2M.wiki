@@ -1,13 +1,18 @@
 # Basic Info
 ### Candidate Titles:
-1. Efficient semantic processing engines for IOT applications
+1. Efficient semantic processing engine for M2M/IOT applications(A、B、C)  
+2. An efficient semantic spatial-temporal processing engine for IOT applications(D、E、F、G)  
+
 
 ### Publishing Targets:
-1. IEEE International Conference on Internet of Things（5月4日）  
-2. IEEE World Forum on Internet of Things(6月15日)
-3. International Conference on Information Processing in Sensor Networks（10月）
-4. International Semantic Web Conference（4月30日）
-5. IEEE/WIC/ACM International Conference on Web Intelligence and Intelligent Agent Technology(4月15日)
+A. IEEE International Conference on Internet of Things（5月4日）  
+B. IEEE World Forum on Internet of Things(6月15日)
+C. International Conference on Information Processing in Sensor Networks（10月）
+D. Journal of Web Semantics    
+E. International Journal on Semantic Web and Information Systems    
+F. International Journal of Web and Grid Services   
+G. Knowledge and Information Systems   
+
 # Overview
 ## Motivation
 
@@ -49,49 +54,34 @@ Computing Window:
 ## Methods or Models
 
 # Experiment Design
-## Data Insight & Expected Results
-(Based on your commonsense, what kind of results you can expect based on current data and problem in hand?)
+
 ## Experiment 1
-Compare the spatial performance of ST-RDF with other spatial RDF systems. 
+We evaluate the throughout for different basic operators in the ST-RDF with varied nodes.
 
 ### Goal
-1. show the advantages of our spatial optimization strategies(naive system)
-2. show the performance advantages of our system  
-3. show the performance for different spatial operations
+1. show the throughout of operators
+2. show the scalability of operators
 
-### Design
-1. compared systems: Strabon、Parliament、spatial-rdf3x、naive system
-2. data sets: refer to Strabon
-3. queries: stSPARQL+spatial-rdf3x
+### Design 2: operators
+1. triple matching operator with 10k,100k... concurrent triple patterns: this is the basic function for streaming query
+2. spatial range query operator with 10k, 100k... concurrent spatial within queries: this is the basic function for spatial query.
+3. binary join: streaming+static(should specify the number of mappings)
+4. spatial binary join: streaming+static(Q4)
+5. spatial binary join: streaming1+streaming2(Q3)
+6. Aggregation 
+
+### Queries  
+Q1: Given someone's id, query his GPS  
+Q2: Given a region, query the people within the region    
+Q3: Query buses's GPS and their driver     
+Q4: Given a people, query his nearby restaurants    
+Q5: Given a people, query his nearby taxies    
+Q6: Given a sensor, query the average value for the sensor    
 
 ### Results
 
-## Experiment 2
-Compare the streaming performance of ST-RDF with other streaming RDF systems and show the throughput and scalability. 
 
-### Goal
-1. show the advantages of our streaming optimization strategies(naive system)
-2. show the performance advantages of our system  
-3. show the performance for window joins of different sizes
-4. show the scalability for increasing nodes
 
-### Design
-1. compared systems: CQELS、E-CQELS、C-SPARQL、 ETALIS
-2. data sets: refer to CQELS
-3. queries: refer to CQELS
-### Results
- 
-## Experiment 3
-design combined spatial-temporal applications, including query, reasoning and computations.
-### Goal
-show some common scenarios for spatial-temporal involved applications.
-### Design
-1. automatic parking(Smart city)
-2. (Healthy)
-3. (Smart Home)
-4.(Environment)
-
-### Results
 
 # Literature Survey & Related Work
 1. A Native and Adaptive Approach for Unified Processing of Linked Streams and Linked Data
