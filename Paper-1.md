@@ -5,13 +5,13 @@
 
 
 ### Publishing Targets:
-A. IEEE International Conference on Internet of Things（5月4日）  
-B. IEEE World Forum on Internet of Things(6月15日)
-C. International Conference on Information Processing in Sensor Networks（10月）
-D. Journal of Web Semantics    
-E. International Journal on Semantic Web and Information Systems    
-F. International Journal of Web and Grid Services   
-G. Knowledge and Information Systems   
+A. IEEE International Conference on Internet of Things（5月4日）    
+B. IEEE World Forum on Internet of Things(6月15日)  
+C. International Conference on Information Processing in Sensor Networks（10月）  
+D. Journal of Web Semantics      
+E. International Journal on Semantic Web and Information Systems      
+F. International Journal of Web and Grid Services    
+G. Knowledge and Information Systems     
 
 # Overview
 ## Motivation
