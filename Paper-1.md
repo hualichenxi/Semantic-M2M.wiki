@@ -64,7 +64,7 @@ We evaluate the throughout for different basic operators in the ST-RDF with vari
 1. show the throughout of operators
 2. show the scalability of operators
 
-### Design 2: operators
+### Design 1: operators
 1. triple matching operator with 10k,100k... concurrent triple patterns: this is the basic function for streaming query
 2. spatial range query operator with 10k, 100k... concurrent spatial within queries: this is the basic function for spatial query.
 3. binary join: streaming+static(should specify the number of mappings)
@@ -83,6 +83,103 @@ Q6: Given a sensor, query the average value for the sensor
 ### Results
 
 
+## Experiment 2  
+In the experiment, we give some common application scenarios of ST-RDF in the M2M background. 
+
+### Goal
+1. show the   
+
+### Design 2  
+### Queries
+
+1. query the people(bus、taxis) within a region  
+2. query the average of AQI/PM2.5 within a region  
+3. query the taxies/friends near a people   
+4. query the parks/res near a people   
+5. query the parking lots/available bikes near a car/people  
+
+
+Query1:
+
+Select ?t where {
+
+?t type "taxi(bus、people、friends)"
+
+Stream: ?t hasGeo ?g[T1]
+
+Filter Within(?g, Polygon)
+
+}
+
+
+Query2:
+
+Select Average(?t) where {
+
+?t hasGeo ?g
+
+?t type "PM2.5/AQI"
+
+Stream: ?t hasValue ?v[T1]
+
+Filter Within(?g, Polygon)
+
+}
+
+
+Query3:
+
+Select ?t where {
+
+?p name "Jack"
+
+?t type "taxi"
+
+Stream1: ?p hasGeo ?g1[T1]
+
+Stream2: ?t hasGeo ?g2[T2]
+
+Filter Distance(?g1, ?g2)<"2km"
+
+}
+
+
+Query4:
+
+Select ?park where {
+
+?people name "Jack"
+
+?park type "park"
+
+?park hasGeo ?g1
+
+Stream: ?people hasGeo ?g2[T1]
+
+Filter Distance(?g1, ?g2)<"1km"
+
+}
+
+
+Query5:
+
+Select ?p where {
+
+?car hasID "001"  
+
+?p type "park"
+
+?p hasGeo ?g1
+
+Stream1: ?car hasGeo ?g2[T1]
+
+Stream2: ?p hasSpots ?num 
+
+Filter Distance(?g1, ?g2)<"1km"
+
+Filter ?num>10
+
+}
 
 
 # Literature Survey & Related Work
