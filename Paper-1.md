@@ -52,8 +52,10 @@ Computing Window:
 # Approach & Solution
 ## General Description
 ## Methods or Models
+![logical schema for the M2M applications](https://raw.githubusercontent.com/wiki/hualichenxi/ST-RDF/images/logical%20schema.png)
 
 # Experiment Design
+
 
 ## Experiment 1
 We evaluate the throughout for different basic operators in the ST-RDF with varied nodes.
