@@ -87,7 +87,7 @@ Q6: Given a sensor, query the average value for the sensor
 In the experiment, we give some common application scenarios of ST-RDF in the M2M background. 
 
 ### Goal
-1. show the   
+1. show the functionality and generality of ST-RDF by using some common examples in the M2M background   
 
 ### Design 2  
 ### Queries
