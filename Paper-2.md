@@ -2,7 +2,7 @@
 ### Candidate Titles:
 1. An efficient semantic spatial-temporal processing engine for M2M/IOT applications 
 2. What does Semantic means to M2M: An Elastic spatial-temporal Semantic Engine for OneM2M applications.
-3. Towards Semantic Web of Things: An Efficient Semantic Processing Engine for M2M/IoT applications.
+3. Towards Semantic Web of Things: An Efficient Semantic Processing Engine for M2M/IoT applications.   
 ### Publishing Targets:
 A. IEEE World Forum on Internet of Things(6月15日)：http://www.ieee-wf-iot.org/cfp.html
 
