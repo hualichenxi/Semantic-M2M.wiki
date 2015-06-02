@@ -1,8 +1,8 @@
 # Basic Info
 ### Candidate Titles:
 1. Semantic Web of Things: Elastic semantic  engine for M2M(IOTs) 
-2. An efficient semantic spatial-temporal processing engine for IOT applications=
-ISWC: Towards Semantic Web of Things: An Efficient Semantic Processing Engine for M2M/IoT applications. 
+2. An efficient semantic spatial-temporal processing engine for IOT applications
+3. Towards Semantic Web of Things: An Efficient Semantic Processing Engine for M2M/IoT applications. 
 
 IoT: What does Semantic means to M2M: An Elastic Semantic Engine for OneM2M applications.
 
