@@ -1,19 +1,15 @@
 # Basic Info
 ### Candidate Titles:
-1. Semantic Web of Things: Elastic semantic  engine for OneM2M applications(A、B、C)  
-2. An efficient semantic spatial-temporal processing engine for IOT applications(D、E、F、G)  
+1. Semantic Web of Things: Elastic semantic  engine for M2M(IOTs) 
+2. An efficient semantic spatial-temporal processing engine for IOT applications=
 ISWC: Towards Semantic Web of Things: An Efficient Semantic Processing Engine for M2M/IoT applications. 
 
 IoT: What does Semantic means to M2M: An Elastic Semantic Engine for OneM2M applications.
 
 ### Publishing Targets:
-A. IEEE International Conference on Internet of Things（5月4日）    
-B. IEEE World Forum on Internet of Things(6月15日)  
-C. International Conference on Information Processing in Sensor Networks（10月）  
-D. Journal of Web Semantics      
-E. International Journal on Semantic Web and Information Systems      
-F. International Journal of Web and Grid Services    
-G. Knowledge and Information Systems     
+A. IEEE International Conference on WEB Intelligence（5月15日）    
+B. International Journal of Distributed Sensor Networks: Special issue:
+Enhancing Internet and Distributed Computing Systems with Wireless Sensor Networks(6月初)  
 
 # Overview
 ## Motivation
