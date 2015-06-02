@@ -177,13 +177,5 @@ Filter ?num>10
 
 
 # Literature Survey & Related Work
-1. A Native and Adaptive Approach for Unified Processing of Linked Streams and Linked Data
-2. C-SPARQL: A CONTINUOUS QUERY LANGUAGE FOR RDF DATA STREAMS
-3. Strabon: A Semantic Geospatial DBMS
-4. Deep integration of spatial query processing into native RDF triple stores
-Andreas
-
-## (Sub domain 1)
-1. (Article title): what has been done? what's the difference between their work and yours? 
-2. 
-## (Sub domain 2)
+1. A Scalable Distributed Architecture Towards Unifying IoT Applications(2014-WFIOT)
+2. A Unified Semantic Knowledge Base for IoT
