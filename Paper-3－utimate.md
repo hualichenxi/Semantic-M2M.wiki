@@ -14,7 +14,8 @@
 
 
 基于m2m的规则挖掘
-rule leaning。
+rule leaning： 性能和可扩展性
+incremental reasoning：
 
 
 ### Publishing Targets:
