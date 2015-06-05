@@ -8,7 +8,7 @@
 
 4.投www的industry track：research points：问题：
 
-从sensor data 给learning knowledge graph，想出几个example
+从sensor data 给learning knowledge graph，想出几个example：时间和空间、位置考虑
 
 健康、家具
 
@@ -16,6 +16,9 @@
 基于m2m的规则挖掘
 rule leaning： 性能和可扩展性
 incremental reasoning：
+
+
+IOT Knowledge Graph
 
 
 ### Publishing Targets:
