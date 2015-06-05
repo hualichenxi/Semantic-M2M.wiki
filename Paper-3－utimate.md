@@ -13,6 +13,10 @@
 健康、家具
 
 
+基于m2m的规则挖掘
+rule leaning。
+
+
 ### Publishing Targets:
 1. AAAI 2016（9月15日）  
 2. WWW(2015年11月，2016年1月) 
