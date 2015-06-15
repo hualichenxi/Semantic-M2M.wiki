@@ -1,12 +1,17 @@
 # Basic Info
-### Candidate Titles:
+### Candidate Titles:  
+
 
 
 ### Publishing Targets:
+1.AAAI 2016（9月15日）  
 
+2.WWW(2015年11月，2016年1月)  
 # Overview
-## Motivation
 
+## Motivation
+People performs routine actions based on their logical thinking, which can be expressed as abstract rules.
+For example, when we feel hot at home, we will turn on the air conditioner. When  
 
 ## Major Contributions
 ### 1. 
