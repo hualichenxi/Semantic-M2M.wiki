@@ -1,6 +1,6 @@
 # Basic Info
 ### Candidate Titles:  
-Rule learning based on 
+Rule learning/mining in streaming M2M data
 
 ### Publishing Targets:
 1.AAAI 2016（9月15日）  
@@ -9,7 +9,7 @@ Rule learning based on
 # Overview
 
 ## Motivation
-People performs routine actions based on their logical thinking, which can be expressed as abstract rules.
+People perform routine actions based on their logical thinking, which can be expressed as abstract rules.
 For example, when we feel hot at home, we will turn on the air conditioner. When there is a traffic jam   
 in front of us, we will choose another uncrowded road.
 ## Major Contributions
