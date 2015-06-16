@@ -10,8 +10,8 @@ Rule learning/mining in streaming M2M data
 
 ## Motivation
 People perform routine actions based on their logical thinking, which can be expressed as abstract rules.
-For example, when we feel hot at home, we will turn on the air conditioner. When there is a traffic jam   
-in front of us, we will choose another uncrowded road.
+For example, when we feel hot at home, we will turn on the air conditioner. When there is a traffic jam  
+in front of us, we will choose another uncrowded road. When a heart disease patient feels
 ## Major Contributions
 ### 1. 
 ### 2.
