@@ -1,4 +1,5 @@
 # Scenario
 # Sensors
+# Devices
 # Background Knowledge
-# Rule
+# Rules
