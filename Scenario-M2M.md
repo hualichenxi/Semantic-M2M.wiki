@@ -13,6 +13,8 @@ elder’s health supervision service for taking care elder, tracking and monitor
 
 # Rules
 1. alarm rules:  
+
+
 hasDisease(John,hypertension)& bloodPressure(John)>shreshold => GPS(John, near people or relatives)
 
 fall(John) => GPS(John,near people or relatives)
@@ -23,6 +25,8 @@ exerciseSteps(John)>=threshold & hasDisease(John) => hasRest(John)
 
 
 2. recommended rules:
+
+
 bodyTem(John)>shreshold => hasDisease(John,cold), hasBronchus(John)&hasDisease(John,cold) => recipe(A)
 
 PM2.5<shreshold & AQI<shreshold => goodWeather(today), goodWeather(today) & hasDisease(John,hypertension) => outdoorExercise(John)
