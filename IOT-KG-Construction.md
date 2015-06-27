@@ -14,7 +14,9 @@ Rules:
 
 ### Scenario 2
 Online Sensors: Uber、
+
 Offline Background Knowledge: 大众点评、Linked Geo Data
+
 Rules:
 
 
