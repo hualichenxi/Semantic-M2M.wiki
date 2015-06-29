@@ -1,6 +1,6 @@
 # Basic Info
 ### Candidate Titles:  
-Rule learning/mining in streaming M2M data
+Rule learning/mining from streaming M2M data
 
 ### Publishing Targets:
 1.AAAI 2016（9月15日）  
