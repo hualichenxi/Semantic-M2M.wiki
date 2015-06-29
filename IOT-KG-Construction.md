@@ -1,7 +1,7 @@
 # Generate Knowledge Graph from IOT Sensors
 ### Candidate Titles:  
 1. Generate M2M knowledge graph from large sensors: a case study from Environment(Traffic) 
-2. A benchmark for spatial-temporal IOT(M2M) knowledge graph()
+2. A benchmark for spatial-temporal IOT(M2M) knowledge graph(Traffic、wearable、smart home、)
 
 
 ### Scenario 1
