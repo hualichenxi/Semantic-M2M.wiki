@@ -8,7 +8,7 @@
 1. AAAI 2016（9月15日）  
 2. WWW(2015年11月，2016年1月) 
 3. SIGMOD 2016（7月16日，Industry 12月）
-4. VLDB 2016（每月可投，2016年3月31日）
+
 
 ### Scenario 1:
 To make mobile device applications more intelligent, one can combine the information obtained via device   sensors with background knowledge in order to deduce the user’s current context, and then use this context   to adapt the application’s behaviour to the user’s needs.   
